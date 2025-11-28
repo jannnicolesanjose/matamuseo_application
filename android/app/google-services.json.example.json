@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1079272694899",
+    "project_id": "matamuseo-62f31",
+    "storage_bucket": "matamuseo-62f31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079272694899:android:8a291223745be30cf6f606",
+        "android_client_info": {
+          "package_name": "com.example.matamuseo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf-3Ff4YVdws7o_LWWglYddXlvAz7KCqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
